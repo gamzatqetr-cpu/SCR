@@ -1,0 +1,1 @@
+I am the creator, and even if the coin's growth is small, I will do everything in my power to increase its value. The coin was issued in small quantities compared to others, and therefore its growth should not be too slow.
